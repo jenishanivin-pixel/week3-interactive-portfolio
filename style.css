@@ -1,0 +1,77 @@
+body{
+    font-family: Arial;
+    background-color: aqua;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: indigo;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav{
+    margin-top: 15px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+nav a:hover{
+    color: yellow;
+}
+section{
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+h2{
+    color: indigo;
+}
+img{
+    border-radius: 10px;
+}
+footer{
+    background-color: indigo;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+button{
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+input, textarea{
+    padding: 10px;
+    width: 250px;
+}
+.light-mode{
+    background-color: white;
+    color: black;
+}
+#errorMessage{
+    color: red;
+    font-weight: bold;
+}
+.dark-mode{
+    background-color:#121212;
+    color:white;
+}
+.dark-mode section{
+    background-color:#1e1e1e;
+    color:white;
+}
+.dark-mode header{
+    background-color:black;
+}
+.dark-mode footer{
+    background-color:black;
+}
+.dark-mode h2{
+    color:lightblue;
+}

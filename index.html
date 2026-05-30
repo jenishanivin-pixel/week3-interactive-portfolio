@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Styled Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Jenisha</h1>
+            <p>Engineering Graduate</p>
+            <button id="themeBtn">Toggle Dark/Light Mode</button>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section id="about">
+                <h2>About Me</h2>
+                <button onclick="toggleAbout()">Show/Hide About</button>
+                <img src="myphoto.jpeg" width="200">
+                <p id="aboutText">My name is Jenisha. I am an Engineering Graduate with a strong interest in Web Development and Conding. I am passionate about learning new skills, solving problems and building a career in the IT industry.</p>
+            </section>
+
+            <section id="skills">
+                <h2>Technical Skills</h2>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Java</li>
+                    <li>MS Office</li>
+                </ul>
+                <h2>Soft Skills</h2>
+                <ul>
+                    <li>communication</li>
+                    <li>Problem Solving</li>
+                    <li>Teamwork</li>
+                    <li>Time Management</li>
+                </ul>
+            </section>
+
+            <section id="gallery">
+                <h2>Technology Gallery</h2>
+                <img id="slider" src="image1.jpg" width="300">
+                <br><br>
+                <button onclick="previousImage()">Previous</button>
+                <button onclick="nextImage()">Next</button>
+            </section>
+
+            <section>
+                <h2>Task Planner</h2>
+                <input type="text" id="taskInput" placeholder="Enter task">
+                <button onclick="addTask()">Add Task</button>
+                <ul id="taskList"></ul>
+            </section>
+
+            <section id="demoForm">
+                <h2>Demo Form Validation</h2>
+                <form id="contactForm">
+                    <input type="text" id="name" placeholder="Enter Name">
+                    <br><br>
+                    <input type="email" id="email" placeholder="Enter Email">
+                    <br><br>
+                    <textarea id="message" placeholder="Enter Message"></textarea>
+                    <br><br>
+                    <button type="submit">Submit</button>
+                </form>
+                <p id="errorMessage"></p>
+            </section>
+
+            <section id="Contact">
+                <h2>Contact</h2>
+                <p>Email: jenishanivin@gmail.com</p>
+                <p>Phone: 9042396032</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>@ 2026 Jenisha | Designed with HTML & CSS</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
